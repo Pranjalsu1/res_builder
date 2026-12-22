@@ -104,7 +104,7 @@ Click **Try the sample resume and job** to see the whole flow. On Groq's free ti
 one lesson, one quiz) takes about 10 seconds and 6–8K tokens. If the free tier's per-minute limit is hit, the
 server waits and retries.
 
-Single-port production build: `npm run build && npm start`, then open http://localhost:5070.
+Single-port production build: `npm run build && npm start`, then open https://res-roan-five.vercel.app/.
 
 ### API
 
